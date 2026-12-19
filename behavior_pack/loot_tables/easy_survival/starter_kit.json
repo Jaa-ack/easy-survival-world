@@ -1,0 +1,213 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                { "id": "protection", "level": [4, 4] },
+                { "id": "unbreaking", "level": [3, 3] },
+                { "id": "mending", "level": [1, 1] },
+                { "id": "respiration", "level": [3, 3] },
+                { "id": "aqua_affinity", "level": [1, 1] }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                { "id": "protection", "level": [4, 4] },
+                { "id": "unbreaking", "level": [3, 3] },
+                { "id": "mending", "level": [1, 1] }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                { "id": "protection", "level": [4, 4] },
+                { "id": "unbreaking", "level": [3, 3] },
+                { "id": "mending", "level": [1, 1] },
+                { "id": "swift_sneak", "level": [3, 3] }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                { "id": "protection", "level": [4, 4] },
+                { "id": "unbreaking", "level": [3, 3] },
+                { "id": "mending", "level": [1, 1] },
+                { "id": "feather_falling", "level": [4, 4] },
+                { "id": "depth_strider", "level": [3, 3] }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_sword",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                { "id": "sharpness", "level": [5, 5] },
+                { "id": "unbreaking", "level": [3, 3] },
+                { "id": "mending", "level": [1, 1] },
+                { "id": "looting", "level": [3, 3] },
+                { "id": "fire_aspect", "level": [2, 2] }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_pickaxe",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                { "id": "efficiency", "level": [5, 5] },
+                { "id": "fortune", "level": [3, 3] },
+                { "id": "unbreaking", "level": [3, 3] },
+                { "id": "mending", "level": [1, 1] }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_axe",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                { "id": "efficiency", "level": [5, 5] },
+                { "id": "sharpness", "level": [5, 5] },
+                { "id": "unbreaking", "level": [3, 3] },
+                { "id": "mending", "level": [1, 1] }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_shovel",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                { "id": "efficiency", "level": [5, 5] },
+                { "id": "unbreaking", "level": [3, 3] },
+                { "id": "mending", "level": [1, 1] }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_hoe",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                { "id": "efficiency", "level": [5, 5] },
+                { "id": "fortune", "level": [3, 3] },
+                { "id": "unbreaking", "level": [3, 3] },
+                { "id": "mending", "level": [1, 1] }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:shield",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                { "id": "unbreaking", "level": [3, 3] },
+                { "id": "mending", "level": [1, 1] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

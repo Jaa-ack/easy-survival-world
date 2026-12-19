@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "輕鬆生存世界 (Easy Survival World)",
+    "description": "16人50分鐘輕鬆生存世界：常駐5種生存祝福（移除抗性與飽食保留致死風險）、房主一鍵發放滿附魔獄髓裝備與半完成地獄門羅盤，真實穿越地獄門穩定落腳後自動切換3顆地獄羅盤。",
+    "uuid": "7b2e9c41-5a6d-4f18-9e3c-2d8a4b71f0a1",
+    "version": [2, 0, 1],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "description": "Easy Survival World functions, starter kit loot table, and lodestone compass structures",
+      "type": "data",
+      "uuid": "c49f1a82-3b7e-48c5-a614-9f0e2c5d83b2",
+      "version": [2, 0, 1]
+    }
+  ]
+}
